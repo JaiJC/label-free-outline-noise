@@ -1,0 +1,4 @@
+clean image: threshold 122.0, cell area 134.5 um2 (holes filled 134.5)
+ 4x noise: threshold 71.9, cell area 148.4 um2 (holes filled 149.3), objects found 226
+ 8x noise: threshold 68.1, cell area 143.1 um2 (holes filled 147.1), objects found 271
+16x noise: threshold 67.8, cell area 125.5 um2 (holes filled 144.8), objects found 297

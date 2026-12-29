@@ -1,0 +1,16 @@
+Image: 660 x 550 pixels, one cell, no label
+Background pixel spread (sd): 6.7 grey levels; cell-to-background step: 114 grey levels
+
+Cell area on the clean image: 134.5 um2 (no smoothing), 133.0 um2 (Gaussian smoothing sigma 2)
+Equivalent diameter on the clean image (smoothed): 13.0 um
+
+Add Gaussian noise (multiples of the background spread), 200 noisy copies per level.
+Area error = change in measured cell area versus the same method on the clean image.
+   noise   raw: median error  worst 5%  extra objects    smoothed: median error  worst 5%  extra objects
+     1x               0.1%      0.3%            0%                     0.2%      0.3%            0%
+     2x               1.1%      1.5%            0%                     0.1%      0.3%            0%
+     4x               9.9%     10.3%          100%                     0.2%      0.5%            0%
+     8x               6.5%      7.3%          100%                     0.3%      0.8%            0%
+    16x               6.1%      7.4%          100%                     1.0%      2.4%            0%
+
+extra objects = share of noisy copies where the outline found more than one object (false specks).
